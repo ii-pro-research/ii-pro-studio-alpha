@@ -1,5 +1,7 @@
 # II PRO Studio
 
+**Впервые на GitHub? [Начните с пошаговой инструкции](docs/FIRST_STEPS.ru.md).**
+
 **Активная разработка приостановлена.** II PRO Studio — исследовательская local-first платформа для инженерных сеансов с ограниченными полномочиями. В публичной Alpha доступны интерфейс Studio, Core, локальные инструменты, механизмы проверки и экспорт Continuity. SIWC DevKit, использованный в приватной гибридной версии, в публичную поставку не входит.
 
 [English README](README.md) · [Итоги исследований](docs/RESEARCH_CLOSEOUT.md) · [Courier MVP](examples/courier-mvp/README.md) · [Протокол II PRO vs Codex](experiments/ii-pro-vs-codex/README.md)
@@ -33,5 +35,7 @@ Linux:
     .venv/bin/python -m ii_pro_ui --no-docker-probe
 
 Studio печатает локальный адрес. См. [настройку Studio](ui/README.md), [Local Engine](docs/LOCAL_ENGINE_STUDIO.md), [демо Core](examples/demo.py) и [Continuity](docs/STAGE_M1_CONTINUITY.md). Ollama и Docker настраиваются отдельно для соответствующих живых операций.
+
+Собственный код II PRO можно использовать по 0BSD или Apache-2.0. У встроенных библиотек свои лицензии.
 
 [Лицензирование](docs/RELEASE_LICENSING.md) · [Уведомления о зависимостях UI](ui/THIRD_PARTY_NOTICES.txt) · [Безопасность](SECURITY.md)

@@ -1,5 +1,7 @@
 # II PRO Studio
 
+**New here? [Start with the step-by-step guide](docs/FIRST_STEPS.md).**
+
 **Research paused.** II PRO Studio is an experimental local-first platform for scoped engineering sessions. This public Alpha contains the Studio UI, Core, local tools, evaluation machinery and Continuity export. The SIWC DevKit used in the private hybrid environment is outside the public distribution.
 
 [Русский README](README.ru.md) · [Research outcomes](docs/RESEARCH_CLOSEOUT.md) · [Courier MVP](examples/courier-mvp/README.md) · [II PRO vs Codex protocol](experiments/ii-pro-vs-codex/README.md)
@@ -34,4 +36,4 @@ On Linux:
 
 Open the loopback address printed by Studio. See [Studio setup](ui/README.md), [Local Engine](docs/LOCAL_ENGINE_STUDIO.md), [Core demo](examples/demo.py) and [Continuity](docs/STAGE_M1_CONTINUITY.md). Ollama and Docker apply to their separately configured live operations. The Foundation Alpha snapshot remains the published code baseline for this closeout.
 
-Apache-2.0 applies to II PRO material marked as such. See [licensing](docs/RELEASE_LICENSING.md), [UI notices](ui/THIRD_PARTY_NOTICES.txt) and [security](SECURITY.md).
+II PRO-owned material may be used under 0BSD or Apache-2.0. Bundled libraries retain their own licenses. See [licensing](docs/RELEASE_LICENSING.md), [UI notices](ui/THIRD_PARTY_NOTICES.txt) and [security](SECURITY.md).

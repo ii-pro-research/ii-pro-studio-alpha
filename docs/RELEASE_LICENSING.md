@@ -2,7 +2,7 @@
 
 ## II PRO-authored code and documentation
 
-II PRO Research releases its own code, tests, configuration and documentation under the [Apache License 2.0](../LICENSE). This grant covers material that II PRO Research has the right to license. Third-party notices and terms continue to apply to their respective components. [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0)
+II PRO Research offers the code, tests, configuration and documentation in this public repository that it has the right to license under either [0BSD](../LICENSE-0BSD) or [Apache-2.0](../LICENSE), at your option. You may use, modify, sell and redistribute the covered material under 0BSD without an attribution or notice condition. The Apache-2.0 option and its terms remain available. Previously published releases retain their original terms. This grant covers only II PRO-owned material in the public repository. Third-party components retain the terms described below. [0BSD at OSI](https://opensource.org/license/0bsd)
 
 ## SIWC DevKit
 
@@ -12,7 +12,7 @@ The in-house adapter, bridge source, project contract and original `runtime-mani
 
 ## Other dependencies
 
-The production UI bundles React 19.3.1, React DOM 19.3.1 and Scheduler 0.28.0 under the MIT License. The exact notice text for each package is retained in [THIRD_PARTY_NOTICES.txt](../ui/THIRD_PARTY_NOTICES.txt). Those notices and the standard Apache-2.0 license text are the identified copied external texts. Docker images, model weights, installed development packages and the DevKit sources, compiled transport and tests are outside this snapshot. Dependencies listed in lockfiles are obtained separately under their upstream terms.
+The production UI bundles React 19.3.1, React DOM 19.3.1 and Scheduler 0.28.0 under the MIT License. The exact notice text for each package is retained in [THIRD_PARTY_NOTICES.txt](../ui/THIRD_PARTY_NOTICES.txt). Those notices and the standard Apache-2.0 and 0BSD license texts accompany the repository. Docker images, model weights, installed development packages and the DevKit sources, compiled transport and tests are outside this snapshot. Dependencies listed in lockfiles are obtained separately under their upstream terms.
 
 ## Provenance and scope
 
@@ -20,4 +20,4 @@ The reviewed release inventory attributes project files to II PRO Research. Refe
 
 ## Research closeout material
 
-The closeout adds II PRO-authored reports, synthetic task specifications, starter stubs and public smoke examples. Courier MVP is included as the two project-owned Python files from its accepted revision, with the recorded agent and operator contributions. The example uses only the Python standard library and adds no third-party source or assets. These additions are offered under the repository Apache-2.0 terms on approval of the closeout publication. The existing license, third-party notices and SIWC redistribution boundary are preserved.
+The closeout adds II PRO-authored reports, synthetic task specifications, starter stubs and public smoke examples. Courier MVP is included as the two project-owned Python files from its accepted revision, with the recorded agent and operator contributions. The example uses only the Python standard library and adds no third-party source or assets. These project-owned materials are covered by the same license choice. The bundled UI notices and SIWC redistribution boundary remain in effect.

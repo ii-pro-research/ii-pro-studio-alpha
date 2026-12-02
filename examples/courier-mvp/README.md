@@ -6,11 +6,23 @@ Accepted source revision: `ce08a276f845ad5f591816e599c7437cdae11eba`. The two Py
 
 ## Run / Запуск
 
-From this directory, with Python 3.12:
+**Windows:** double-click `Start-Courier.cmd`. **Linux:** from this folder, run `python3 -B run_courier.py`. Python 3.12 or newer is required. The launcher prints a loopback address and opens it in your browser. Stop it with **Ctrl+C**.
 
-    python -B -c "from app import create_app; from wsgiref.simple_server import make_server; make_server('127.0.0.1', 8771, create_app('courier.sqlite3')).serve_forever()"
+The launcher keeps your database in `II-PRO-Courier/courier.sqlite3` in your home directory. To back up the data, stop the app before copying the file to private storage. See the [Russian guide](../../docs/FIRST_STEPS.ru.md) or [English guide](../../docs/FIRST_STEPS.md) for example inputs and CSV export.
 
-Open [http://127.0.0.1:8771/](http://127.0.0.1:8771/). Stop with Ctrl+C. Keep the SQLite file private, and stop the app before copying that file as a local backup. Use the same path to reopen it. The launcher above is for loopback only.
+<a id="existing-data"></a>
+
+### Existing data / Существующие записи
+
+Stop the old server. To open an existing database, pass its path explicitly:
+
+    python3 -B run_courier.py --data "/path/to/courier.sqlite3"
+
+On Windows, run from PowerShell in this folder:
+
+    .\Start-Courier.cmd --data "path-to-your-copy.sqlite3"
+
+Replace the sample path with the path to your existing file. Never upload the database or CSV output containing real records.
 
 ## Acceptance and attribution / Приёмка и вклад
 
