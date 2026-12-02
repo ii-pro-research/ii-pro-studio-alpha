@@ -2,7 +2,7 @@
 
 ## II PRO code and documentation
 
-[0BSD](../LICENSE) covers the II PRO-owned code, tests, configuration and documentation in this public checkout, including the Courier MVP. It permits personal and commercial use, modification and redistribution without requiring attribution. Permissions already granted with earlier releases remain valid.
+II PRO Research does not issue a new general license for its own material in this checkout. Permissions already granted for earlier published versions remain valid.
 
 ## Included third-party components
 

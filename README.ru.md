@@ -36,6 +36,4 @@ Linux:
 
 Studio печатает локальный адрес. См. [настройку Studio](ui/README.md), [Local Engine](docs/LOCAL_ENGINE_STUDIO.md), [демо Core](examples/demo.py) и [Continuity](docs/STAGE_M1_CONTINUITY.md). Ollama и Docker настраиваются отдельно для соответствующих живых операций.
 
-Собственный код II PRO доступен по [0BSD](LICENSE). Его можно использовать, менять и распространять, в том числе коммерчески, без указания автора. Библиотеки интерфейса распространяются по MIT.
-
 [Лицензирование](docs/RELEASE_LICENSING.md) · [Уведомления о зависимостях UI](ui/THIRD_PARTY_NOTICES.txt) · [Безопасность](SECURITY.md)

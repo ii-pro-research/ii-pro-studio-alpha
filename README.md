@@ -36,4 +36,4 @@ On Linux:
 
 Open the loopback address printed by Studio. See [Studio setup](ui/README.md), [Local Engine](docs/LOCAL_ENGINE_STUDIO.md), [Core demo](examples/demo.py) and [Continuity](docs/STAGE_M1_CONTINUITY.md). Ollama and Docker apply to their separately configured live operations. The Foundation Alpha snapshot remains the published code baseline for this closeout.
 
-II PRO-owned material is available under [0BSD](LICENSE), including for commercial use and redistribution without attribution. Bundled UI libraries are MIT-licensed. See [licensing](docs/RELEASE_LICENSING.md), [UI notices](ui/THIRD_PARTY_NOTICES.txt) and [security](SECURITY.md).
+See [distribution terms](docs/RELEASE_LICENSING.md), [UI notices](ui/THIRD_PARTY_NOTICES.txt) and [security](SECURITY.md).

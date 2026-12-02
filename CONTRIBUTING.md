@@ -10,4 +10,4 @@ The project aims to build reliable, increasingly local-first engineering intelli
 
 Bug reports should include the commit, platform, expected and observed behavior, and a minimal sanitized reproduction. See [SECURITY.md](SECURITY.md) for vulnerabilities.
 
-Submit only material you have the right to contribute. By submitting material for inclusion as II PRO code or documentation, you offer it under [0BSD](LICENSE). Preserve the original notices of all third-party materials.
+Submit only material you have the right to contribute. Preserve the original notices of all third-party materials.
