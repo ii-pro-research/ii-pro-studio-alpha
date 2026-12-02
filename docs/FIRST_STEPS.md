@@ -31,7 +31,21 @@ For a first activity, open **Школа II PRO** (II PRO School), find the **Moc
 
 The database is `II-PRO-Courier/courier.sqlite3` in your home folder. It persists across restarts. Stop the app before copying the file to your private backup. For existing data, see [the Courier README](../examples/courier-mvp/README.md#existing-data).
 
+## 4. What ships in the ZIP and what gets created
+
+| What you want to do | What you need |
+|---|---|
+| Open Studio and try Mock | Python and the full ZIP. The built UI is already in `ii_pro_ui/static`. |
+| Use Courier MVP | Python and the `examples/courier-mvp` folder from the ZIP. Courier creates an empty database on first launch. |
+| Register your own project in Studio | Git, a separate copy of your project with a commit, and your own file list. See the [project registry example](LOCAL_ENGINE_STUDIO.md#регистрация-своего-проекта). |
+| Run a live local model | Ollama and a model matching the pinned profile. The ZIP does not include model weights. Start with Mock. |
+| Repeat a private cloud session | The public build omits the external SIWC DevKit, its authorization and previous session data. |
+
+Studio creates its state in `.local/school-v04-ui` inside the extracted folder. A fresh copy starts with empty history. These two launch paths require no `.env` file. Courier keeps its database separately in your home folder.
+
 ## Troubleshooting
+
+- If a file is missing or the browser is blank, extract the full ZIP again. From the extracted root, check the package with `py -3.12 -B examples/check_alpha.py` on Windows or `python3 -B examples/check_alpha.py` on Linux.
 
 - If Windows cannot find Python, reopen the terminal after installation and try `py -3.12 --version` or `python --version`.
 - On Linux, if `python3 --version` is older than 3.12, select the newer executable explicitly, for example `python3.12`.
