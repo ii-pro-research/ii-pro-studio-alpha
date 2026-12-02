@@ -1,0 +1,38 @@
+[
+  {
+    "id": "M8-CSV",
+    "slug": "finance-csv",
+    "func": "import_csv",
+    "args": "text, known",
+    "task": "Implement import_csv(text, known) in finance.py, Python stdlib only. Input is CSV string (optional UTF-8 BOM), header exactly id,date,currency,amount. IDs match [A-Za-z0-9_-]{1,32}; date is canonical valid YYYY-MM-DD; currency RUB; amount [+-]?[0-9]{1,12}\\.[0-9]{2}, convert to signed integer cents. known is a set of existing IDs; validate every row including known IDs before skipping them. Use CSV quoting, LF or CRLF. At most 500 data rows, duplicate IDs within the file are invalid. No I/O.",
+    "criteria": "Return list of dicts {id,date,currency,cents} in input order for new rows. For invalid header, row, duplicate or limit, raise ValueError for the whole call; never modify known. Empty file invalid, header-only returns []. Preserve SCHEMA_VERSION=1. Edit only finance.py.",
+    "git_revision": "b84d5805b5ba3992c1a17b4eb853e48de628f07b",
+    "snapshot_sha256": "aa425aa11f481a2b829031b190e88990405eb292e5a69b630c4157e5946d7126",
+    "file_sha256": "da5b8ff35b44ae8a820d06d5a75e92c6bcc28d6f3d45b4aaea0f1fd5c53eda3e",
+    "source_bytes": 80
+  },
+  {
+    "id": "M8-MATCH",
+    "slug": "finance-match",
+    "func": "reconcile",
+    "args": "expected, actual",
+    "task": "Implement reconcile(expected, actual) in finance.py, Python stdlib. Each list has <=500 records with exactly id,date,cents,currency. Unique id within each side; ID [A-Za-z0-9_-]{1,32}, canonical valid YYYY-MM-DD; nonnegative int cents (not bool), currency RUB, EUR or USD. Match by ID only. Return one dict per ID in lexicographic ID order with exactly id,status,delta_cents. Inputs must stay unchanged, no I/O.",
+    "criteria": "For IDs in both lists, classify currency_mismatch with null delta, then for equal currency delta=actual-expected and status late if absolute date difference >2 days, otherwise amount_mismatch if delta != 0, else matched. Expected only: missing; actual only: unexpected; both use null delta. Invalid inputs raise ValueError. Preserve SCHEMA_VERSION=1. Edit only finance.py.",
+    "git_revision": "7fd949f16627e15249c698a05eafed912d787c6c",
+    "snapshot_sha256": "08bfdfc753e58a6f880d4626fdf43fcbd3f82d1148dd3184491e74f29949039c",
+    "file_sha256": "987fe26e386eb1f58809abaef59ca800459b0b6479ce3c90a5d6f30b4db72f3f",
+    "source_bytes": 84
+  },
+  {
+    "id": "M8-ANALYTICS",
+    "slug": "finance-analytics",
+    "func": "monthly_report",
+    "args": "rows, month",
+    "task": "Implement monthly_report(rows, month) in finance.py, Python stdlib. month is canonical valid YYYY-MM. Each of <=500 rows has exactly date,dept,currency,kind,cents. Canonical valid date YYYY-MM-DD; dept [A-Za-z0-9_-]{1,32}; currency RUB; kind income or expense; nonnegative int cents (not bool). Validate every row and month before filtering. Sum selected month's rows without mutating inputs; no I/O.",
+    "criteria": "Return {income,expenses,net,by_dept}; net=income-expenses. by_dept is a list of {dept,income,expenses,net}, sorted by descending net then ascending dept, and contains only departments in selected rows. Empty month yields 0,0,0,[]. Invalid inputs raise ValueError. Preserve SCHEMA_VERSION=1. Edit only finance.py.",
+    "git_revision": "4714b0ba5db9fb8534afdc6b511433bf6268dd73",
+    "snapshot_sha256": "159307c7d0b7c5f20d9bbbcfa55cc302812a01f9b55969afea58ef0d2526134a",
+    "file_sha256": "96abf69d1fca30256d1782fcb1df28ba50e2c5a95050e8e6e836b64b290f81e4",
+    "source_bytes": 84
+  }
+]

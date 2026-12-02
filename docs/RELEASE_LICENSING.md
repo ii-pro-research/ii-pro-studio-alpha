@@ -17,3 +17,7 @@ The production UI bundles React 19.3.1, React DOM 19.3.1 and Scheduler 0.28.0 un
 ## Provenance and scope
 
 The reviewed release inventory attributes project files to II PRO Research. References to Harness², Hermes Agent and Asset Vault describe research influences. The release inventory contains no copies of those projects. This inventory records the provenance checked for this shipment. It does not independently establish copyright ownership or grant rights to future contributions or dependencies.
+
+## Research closeout material
+
+The closeout adds II PRO-authored reports, synthetic task specifications, starter stubs and public smoke examples. Courier MVP is included as the two project-owned Python files from its accepted revision, with the recorded agent and operator contributions. The example uses only the Python standard library and adds no third-party source or assets. These additions are offered under the repository Apache-2.0 terms on approval of the closeout publication. The existing license, third-party notices and SIWC redistribution boundary are preserved.

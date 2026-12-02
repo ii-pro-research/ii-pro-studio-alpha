@@ -15,3 +15,7 @@ ii_pro_ui/static/** -text
 ii_pro_team/devkit_bridge/** -text
 # Preserve exact upstream notice text, including its original trailing spaces.
 ii_pro_team/devkit_bridge/vendor/THIRD_PARTY_NOTICES.md -whitespace
+
+# Preserve frozen examples byte-for-byte in Windows checkouts.
+/examples/courier-mvp/*.py text eol=lf
+/experiments/ii-pro-vs-codex/baselines/**/finance.py text eol=lf
